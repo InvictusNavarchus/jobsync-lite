@@ -1,0 +1,15 @@
+{
+	"/": [
+		"src/routes/+page.server.ts",
+		"src/routes/+layout.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/jobs": [
+		"src/routes/jobs/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/resumes": [
+		"src/routes/resumes/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	]
+}
